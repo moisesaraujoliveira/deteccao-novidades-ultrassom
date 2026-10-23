@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite a tese abaixo."
+title: "ndt-novelty: detecção de novidades para inspeção não destrutiva por ultrassom"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "Oliveira"
+    given-names: "Moisés Araújo"
+preferred-citation:
+  type: thesis
+  title: "Detecção de Novidades para Inspeção Não Destrutiva por Ultrassom"
+  authors:
+    - family-names: "Oliveira"
+      given-names: "Moisés Araújo"
+  institution:
+    name: "Universidade Federal da Bahia, Programa de Pós-Graduação em Engenharia Elétrica"
+  thesis-type: "Tese de Doutorado"

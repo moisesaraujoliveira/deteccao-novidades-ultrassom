@@ -1,0 +1,73 @@
+{
+  "nome": "Exp2 - pulso-eco por imersão em pá de aerogerador (1 MHz)",
+  "classes": [
+    "SEM_DEFEITO",
+    "DEFEITO1",
+    "DEFEITO2",
+    "DEFEITO3"
+  ],
+  "classe_normal": "SEM_DEFEITO",
+  "n_amostras": 2500,
+  "cadeia": {
+    "normalizar_por_sinal": false,
+    "wavelet": "db3",
+    "nivel_dwt": 3,
+    "caracteristicas": {
+      "n_fft": 2048,
+      "banda_hz": [
+        200000.0,
+        1500000.0
+      ],
+      "n_bins_espectro": 32,
+      "usar_espectro": true,
+      "usar_envoltoria": true,
+      "usar_eos": true,
+      "usar_pacotes": true
+    },
+    "variancia_pca": 0.95,
+    "residuo_pca": true
+  },
+  "validacao": {
+    "n_folds": 10,
+    "semente": 0,
+    "percentil_limiar": 95.0,
+    "cv_referencia": 0
+  },
+  "metodos": {
+    "K-means": {
+      "k_max": 10,
+      "n_init": 50
+    },
+    "SVDD": {
+      "fracao_fora": 0.05
+    },
+    "VNN": {
+      "delta": 0.015,
+      "k_min": 2,
+      "k_max": 50,
+      "modo": "global"
+    },
+    "Fuzzy": {
+      "base": [
+        "K-means",
+        "SVDD",
+        "VNN"
+      ]
+    },
+    "Ensemble": {
+      "base": [
+        "K-means",
+        "SVDD",
+        "VNN",
+        "Fuzzy"
+      ],
+      "validador": "lstm",
+      "beta": 0.5,
+      "parametros_validador": {
+        "janela": 5,
+        "n_ocultos": 16,
+        "epocas": 200
+      }
+    }
+  }
+}

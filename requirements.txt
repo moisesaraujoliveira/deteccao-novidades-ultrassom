@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+PyWavelets>=1.4
+matplotlib>=3.7
+# opcional — necessário apenas para o validador temporal LSTM do ensemble
+torch>=2.0

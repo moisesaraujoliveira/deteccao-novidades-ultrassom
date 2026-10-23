@@ -1,0 +1,23 @@
+# dados experimentais e resultados (não versionar)
+dados/
+dados_sinteticos/
+resultados/
+figuras/
+*.txt
+!requirements*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# SO/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
